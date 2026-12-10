@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.3] - 2026-12-10
+
+- Resolved 22 advisories in the development dependency tree.
+- Updated the build and test tooling, including Rolldown 1.4 and Jest 30.
+- Updated to TypeScript 7.0.2 and switched to bundler module resolution.
+- Included the public TypeScript declaration in the npm package.
+
 ## [2.0.0] - 2026-06-12
 
 ### ⚠ BREAKING CHANGES

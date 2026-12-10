@@ -2,7 +2,7 @@ Object.defineProperties(exports, {
 	__esModule: { value: true },
 	[Symbol.toStringTag]: { value: "Module" }
 });
-//#region lib/utils.js
+// lib/utils.js
 const toString = Object.prototype.toString;
 function getTag(value) {
 	if (value == null) return value === void 0 ? "[object Undefined]" : "[object Null]";
@@ -45,8 +45,7 @@ function addSeperator(result = "", seperator = "") {
 	}
 	return resultWords.join(" ");
 }
-//#endregion
-//#region lib/index.js
+// lib/index.js
 const base = [
 	"không",
 	"một",
@@ -151,7 +150,7 @@ const getText = (number, seperator = "") => {
 	if (Number.isNaN(number)) throw new Error("Input is not a number");
 	if (!isFinite(number)) throw new Error("Your number is too big");
 	if (!Number.isInteger(number)) throw new Error("Input must be an integer");
-	if (Math.abs(number) >= 9007199254740992) throw new Error("Your number is too big");
+	if (Math.abs(number) >= 0x20000000000000) throw new Error("Your number is too big");
 	if (number < 0) return `âm ${getText(Math.abs(number))}`;
 	const length = `${number}`.length;
 	let result;
@@ -165,7 +164,6 @@ const getText = (number, seperator = "") => {
 	return result;
 };
 const numberToText = { getText };
-//#endregion
 exports.default = numberToText;
 exports.getText = getText;
 
