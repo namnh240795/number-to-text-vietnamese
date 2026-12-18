@@ -5,3 +5,4 @@ overrides:
 
 allowBuilds:
   '@parcel/watcher': false
+  'unrs-resolver': true
