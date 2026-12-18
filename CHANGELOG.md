@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.4] - 2026-12-18
+
+### Performance
+
+- Rewrote `getText` to use integer grouping and precomputed word tables instead of string splitting/reversing. About 7.5× faster on mixed inputs and up to 17× faster with a separator; output, API and error messages are unchanged (701 tests pass, exhaustive parity check: 0 diffs).
+
 ## [2.0.3] - 2026-12-10
 
 - Resolved 22 advisories in the development dependency tree.
