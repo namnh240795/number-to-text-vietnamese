@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.5] - 2026-12-18
+
+### Tooling
+
+- Replaced Jest and Babel with Vitest 4 (Vite 8, Rolldown-powered) for the test suite.
+- Added an ESLint flat config and upgraded ESLint to 10.17 — `npm run lint` works again.
+- Updated Rolldown to 1.5.1 and removed obsolete pnpm overrides.
+- Reduced the dev dependency tree from 492 to 182 packages; `pnpm audit` and `npm audit` report no vulnerabilities.
+
 ## [2.0.4] - 2026-12-18
 
 ### Performance
